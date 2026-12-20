@@ -44,7 +44,7 @@ Our security programme includes:
 - incident and vulnerability management;
 - a formal Information Security Management System (ISMS).
 
-BrainCompass is working toward **ISO/IEC 27001 certification**.
+The information security management system (ISMS) of BrainCompass B.V. is certified to **ISO/IEC 27001:2022**.
 
 ## Our repositories
 
